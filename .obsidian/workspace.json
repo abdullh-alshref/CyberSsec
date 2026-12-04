@@ -11,10 +11,24 @@
             "id": "1065281a257e7217",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Model/HTB/Linux Fundamentals/File System.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "File System"
             }
           }
         ]
@@ -79,7 +93,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "fc724573692f234a",
@@ -155,7 +170,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "TryHackMe/this for test.md",
+                "file": "Untitled.base",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -182,13 +197,23 @@
       "bases:Create new base": false
     }
   },
-  "active": "d9e5e0409277a167",
+  "active": "1065281a257e7217",
   "lastOpenFiles": [
+    "Pasted image 20261204163437.png",
+    "Pasted image 20261204152149.png",
+    "Model/HTB/Linux Fundamentals/File System.md",
+    "Untitled.md",
+    "Model/HTB/Linux Fundamentals",
+    "Untitled",
+    "TryHackMe/this for test.md",
+    "Untitled.base",
+    "Tools/Wireshark",
+    "Tools/Nmap",
+    "Model/TRY",
+    "Model/HTB",
     "Tools",
     "CTF",
-    "Cyber Note",
-    "Welcome.md",
-    "TryHackMe/this for test.md",
-    "TryHackMe"
+    "Model",
+    "Welcome.md"
   ]
 }
