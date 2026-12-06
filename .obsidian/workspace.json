@@ -30,8 +30,33 @@
               "icon": "lucide-file",
               "title": "File System"
             }
+          },
+          {
+            "id": "33bbca9ec4a5d850",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Model/HTB/Linux Fundamentals/Windows Fundamentals.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Windows Fundamentals"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -196,16 +221,17 @@
       "bases:Create new base": false
     }
   },
-  "active": "d9e5e0409277a167",
+  "active": "33bbca9ec4a5d850",
   "lastOpenFiles": [
-    "Pasted image 20261204163437.png",
-    "Pasted image 20261204152149.png",
     "Model/HTB/Linux Fundamentals/File System.md",
-    "Untitled.md",
-    "Model/HTB/Linux Fundamentals",
-    "Untitled",
-    "TryHackMe/this for test.md",
+    "images",
+    "Model/HTB/Linux Fundamentals/Windows Fundamentals.md",
     "Untitled.base",
+    "images/Pasted image 20261204163437.png",
+    "Untitled.md",
+    "images/Pasted image 20261204152149.png",
+    "Model/HTB/Linux Fundamentals",
+    "TryHackMe/this for test.md",
     "Tools/Wireshark",
     "Tools/Nmap",
     "Model/TRY",
