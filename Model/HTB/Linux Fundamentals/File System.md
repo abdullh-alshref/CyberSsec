@@ -1,5 +1,5 @@
 **ther is file straucture its all linux its file usb mic users desktop bootloder every thing is file system first you must know that everything goes back to the root (/)**
-![[Pasted image 20261204152149.png|553]]
+![[Pasted image 20261204152149.png|697]]
 
 
 | /                                                   | /home                                         | /root                                         | /bin                                                    | /var                                                             | /tmp                                       |
@@ -185,5 +185,63 @@ cry0l1t3@htb[/htb]$ chmod a+r shell && ls -l shell
 
 -rwxr-xr-x   1 cry0l1t3 htbteam 0 May  4 22:12 shell
 ```
-> [!TODO] Bookmark
-> Stopped here: **User Management (Section 15/30)**
+## User Management
+Sudo is the powerfull word for the big and strong hacker its mean (Plz do this ).. its jok
+this sudo to adminstriter and the manger sys so if i want something non can do from user or have a permission i type sudo 
+```        shellsession
+j0z515alshiref@htb[/htb]$ sudo cat /etc/shadow
+
+root:<SNIP>:18395:0:99999:7:::
+daemon:*:17737:0:99999:7:::
+bin:*:17737:0:99999:7:::
+<SNIP>
+```
+we have some command for mange the Sys for add user and delete user and modfi user and add user to group and deleteing users from group and passwd for change password
+
+| Command  | Description                          |
+| -------- | ------------------------------------ |
+| sudo     | Execute command as a Different user. |
+| su       | to be a hero                         |
+| useradd  | adding users.                        |
+| userdel  | deleting users.                      |
+| usermod  |                                      |
+| addgroup | adding to group                      |
+| delgroup | deleting from group                  |
+| passwd   | change password                      |
+
+## Service and Process Management
+we have her *systemctl* to cover this section this example for you if want start service like ssh
+do this ->
+```        shellsession
+j0z515alshiref@htb[/htb]$ systemctl start ssh
+```
+and you want see the status 
+```        shellsession
+j0z515alshiref@htb[/htb]$ systemctl status ssh
+
+● ssh.service - OpenBSD Secure Shell server
+   Loaded: loaded (/lib/systemd/system/ssh.service; enabled; vendor preset: enabled)
+   Active: active (running) since Thu 2020-05-14 15:08:23 CEST; 24h ago
+   Main PID: 846 (sshd)
+   Tasks: 1 (limit: 4681)
+   CGroup: /system.slice/ssh.service
+           └─846 /usr/sbin/sshd -D
+
+Mai 14 15:08:22 inlane systemd[1]: Starting OpenBSD Secure Shell server...
+Mai 14 15:08:23 inlane sshd[846]: Server listening on 0.0.0.0 port 22.
+Mai 14 15:08:23 inlane sshd[846]: Server listening on :: port 22.
+Mai 14 15:08:23 inlane systemd[1]: Started OpenBSD Secure Shell server.
+Mai 14 15:08:30 inlane systemd[1]: Reloading OpenBSD Secure Shell server.
+Mai 14 15:08:31 inlane sshd[846]: Received SIGHUP; restarting.
+Mai 14 15:08:31 inlane sshd[846]: Server listening on 0.0.0.0 port 22.
+Mai 14 15:08:31 inlane sshd[846]: Server listening on :: port 22.
+
+```
+to add ssh to the sysv script to tell the system to run this sevice after sturtup
+```        shellsession
+j0z515alshiref@htb[/htb]$ systemctl enable ssh
+
+Synchronizing state of ssh.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable ssh
+```
+

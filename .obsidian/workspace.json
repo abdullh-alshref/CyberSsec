@@ -93,8 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "fc724573692f234a",
@@ -197,7 +196,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "1065281a257e7217",
+  "active": "d9e5e0409277a167",
   "lastOpenFiles": [
     "Pasted image 20261204163437.png",
     "Pasted image 20261204152149.png",
