@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Model/HTB/Linux Fundamentals/File System.md",
+                "file": "Model/TRY room/Whats is Networking ?.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,23 +28,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "File System"
-            }
-          },
-          {
-            "id": "33bbca9ec4a5d850",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "images/Pasted image 20261204152149.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261204152149"
+              "title": "Whats is Networking ?"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -209,24 +196,28 @@
       "bases:Create new base": false
     }
   },
-  "active": "33bbca9ec4a5d850",
+  "active": "1065281a257e7217",
   "lastOpenFiles": [
-    "Model/HTB/Windows Fundamentals.md",
-    "Model/HTB/Linux Fundamentals/File System.md",
+    "CTF/Bandit game/20 to 33.md",
+    "Model/TRY room/Whats is Networking ?.md",
+    "CTF/Machine/Tryhackme target",
+    "CTF/Machine/HTB target",
+    "CTF/Machine",
+    "CTF/Bandit game/10 to 20.md",
+    "CTF/Bandit game/1 to 10.md",
+    "Model/HTB modle/Linux Fundamentals/File System.md",
+    "CTF/Bandit game",
+    "Model/HTB modle/Windows Fundamentals.md",
+    "images/Pasted image 20261204152149.png",
     "images",
     "Untitled.base",
     "images/Pasted image 20261204163437.png",
     "Untitled.md",
-    "images/Pasted image 20261204152149.png",
-    "Model/HTB/Linux Fundamentals",
+    "Model/HTB modle/Linux Fundamentals",
     "TryHackMe/this for test.md",
     "Tools/Wireshark",
     "Tools/Nmap",
-    "Model/TRY",
-    "Model/HTB",
-    "Tools",
-    "CTF",
-    "Model",
+    "Model/TRY room",
     "Welcome.md"
   ]
 }
