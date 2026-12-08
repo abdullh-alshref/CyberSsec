@@ -88,7 +88,7 @@ do you know whats mean every char ??
 | **(IO)** | Inherit Only — does not apply to current item.        |
 | **(NP)** | Do Not Propagate Inherit — stops further inheritance. |
 | **(I)**  | Permission inherited from parent container.           |
-| **F**    | Full access.                                          |
+| ***F***  | *Full access.*                                        |
 | **D**    | Delete access.                                        |
 | **N**    | No access.                                            |
 | **M**    | Modify access.                                        |
@@ -101,4 +101,59 @@ do you know whats mean every char ??
 - **Grant with inheritance:** `icacls <path> /grant <user>:(OI)(CI)<permission>`
 - **Revoke permission:** `icacls <path> /remove <user>`
 
- Stop section 4/15
+ ---
+ ## Q
+ Find the non-standard directory
+ this q we should see the directory from c only so i type **dir c:\
+ 
+ ---
+ ## SMB protocol
+ this Protocol for windows (Server Message Block)
+
+---
+## Windows Registry
+The Registry is organized into hives, keys, subkeys, and values
+
+| Component  | Description                                                                                                                                      |
+| :--------- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Hive**   | A top-level section of the Registry that contains various types of settings, such as system-wide configuration or settings for the current user. |
+| **Key**    | A container within a hive, similar to a folder. A key can contain additional keys and values.                                                    |
+| **Subkey** | A key located beneath another key. Subkeys are used to organize related settings into a hierarchy.                                               |
+| **Value**  | An individual setting stored within a key. Each value has a name, a data type, and its associated data.                                          |
+
+| Hive | Abbreviation | Purpose |
+| :--- | :--- | :--- |
+| `HKEY_CURRENT_USER` | `HKCU` | Stores settings for the currently logged-on user. |
+| `HKEY_LOCAL_MACHINE` | `HKLM` | Stores system-wide hardware, software, and operating system settings. |
+| `HKEY_CLASSES_ROOT` | `HKCR` | Stores file associations and application registration information. |
+| `HKEY_USERS` | `HKU` | Contains user profiles currently loaded on the system. |
+| `HKEY_CURRENT_CONFIG` | `HKCC` | Contains information about the current hardware configuration. |
+and we can use command line in windows to se **reg** like this  
+```        cmd
+C:\htb> reg /?
+
+REG Operation [Parameter List]
+
+  Operation  [ QUERY   | ADD    | DELETE  | COPY    |
+               SAVE    | LOAD   | UNLOAD  | RESTORE |
+               COMPARE | EXPORT | IMPORT  | FLAGS ]
+
+Return Code: (Except for REG COMPARE)
+
+  0 - Successful
+  1 - Failed
+
+For help on a specific operation type:
+
+  REG Operation /?
+
+Examples:
+
+  REG QUERY /?
+  REG ADD /?
+  REG DELETE /?
+  REG COPY /?
+  REG SAVE /?
+  REG RESTORE /?
+```
+

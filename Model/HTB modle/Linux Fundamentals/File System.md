@@ -245,3 +245,63 @@ Synchronizing state of ssh.service with SysV service script with /lib/systemd/sy
 Executing: /lib/systemd/systemd-sysv-install enable ssh
 ```
 
+---
+
+| Command      | Key Flags                           | What It Does                                                                           |
+| :----------- | :---------------------------------- | :------------------------------------------------------------------------------------- |
+| `ls`         | `-l`, `-a`, `-h`, `-t`              | Lists directory contents (`-a` shows hidden files, `-h` human-readable sizes).         |
+| `cd`         | `-`                                 | Changes current directory (`cd -` returns to the previous directory).                  |
+| `cp`         | `-r`, `-i`, `-v`, `-p`              | Copies files or directories (`-r` recursive, `-i` prompt before overwrite).            |
+| `mv`         | `-i`, `-v`, `-n`                    | Moves or renames files and directories (`-n` prevents overwriting existing files).     |
+| `rm`         | `-r`, `-f`, `-i`, `-v`              | Removes files or directories (`-r` recursive, `-f` force without prompt).              |
+| `mkdir`      | `-p`, `-v`                          | Creates directories (`-p` creates parent directories as needed).                       |
+| `cat`        | `-n`, `-A`                          | Displays file contents (`-n` numbers all output lines).                                |
+| `grep`       | `-i`, `-r`, `-n`, `-v`              | Searches text patterns (`-i` case-insensitive, `-r` recursive, `-n` line numbers).     |
+| `find`       | `-name`, `-type`, `-size`, `-mtime` | Searches files in a directory tree by name, type (`f`/`d`), size, or age.              |
+| `chmod`      | `-R`, `+x`, `755`, `600`            | Changes file permissions (`-R` recursive, `+x` adds execute permission).               |
+| `chown`      | `-R`, `user:group`                  | Changes file owner and group (`-R` applies recursively).                               |
+| `ps`         | `aux`, `-ef`, `-u`                  | Displays running processes (`ps aux` shows detailed snapshots of all processes).       |
+| `kill`       | `-9`, `-15`, `-l`                   | Sends signals to processes by PID (`-9` / `SIGKILL` forces immediate termination).     |
+| `df`         | `-h`, `-T`                          | Shows disk space usage on mounted filesystems (`-h` human-readable).                   |
+| `du`         | `-sh`, `-a`, `--max-depth`          | Estimates file and directory space usage (`du -sh` summarizes total size).             |
+| `tar`        | `-c`, `-x`, `-v`, `-f`, `-z`        | Archives or extracts `.tar` and `.tar.gz` files (`tar -xzvf archive.tar.gz`).          |
+| `ssh`        | `-i`, `-p`, `-L`, `-R`              | Connects to a remote host over SSH (`-i` identity key, `-p` custom port).              |
+| `ip`         | `a`, `r`, `link`                    | Inspects and manages network interfaces, IP addresses, and routing tables.             |
+| `curl`       | `-I`, `-L`, `-X`, `-o`              | Transfers data over URLs (`-I` headers only, `-L` follow redirects, `-X` HTTP method). |
+| `journalctl` | `-u`, `-f`, `-xe`, `--since`        | Queries systemd logs (`-u` filter by service unit, `-f` follow live logs).             |
+
+| Command            | Key Flags                                      | What It Does                                                                                      |
+| :----------------- | :--------------------------------------------- | :------------------------------------------------------------------------------------------------ |
+| `ss`               | `-tulnp`, `-s`, `-t`, `-u`                     | Inspects active network sockets and listening ports (`-tulnp` shows TCP/UDP + PID).               |
+| `systemctl`        | `status`, `start`, `stop`, `restart`, `enable` | Controls and inspects systemd services and units.                                                 |
+| `uname`            | `-a`, `-r`, `-m`                               | Prints kernel name, release version (`-r`), and machine architecture (`-m`).                      |
+| `df` / `lsblk`     | `-f`, `-a`, `-p`                               | `lsblk` lists block devices and partitions (`-f` shows filesystems and UUIDs).                    |
+| `mount` / `umount` | `-t`, `-o`, `-l`                               | Attaches or detaches filesystems (`-t` specifies filesystem type, `-o` mount options).            |
+| `awk`              | `-F`, `-v`, `-f`                               | Scans and processes structured text or column data (`-F` sets field delimiter).                   |
+| `sed`              | `-i`, `-n`, `-e`                               | Stream editor for text substitution and filtering (`-i` edits files in place).                    |
+| `head` / `tail`    | `-n`, `-f`, `-c`                               | Prints the first (`head`) or last (`tail`) lines of output (`tail -f` streams live updates).      |
+| `wc`               | `-l`, `-w`, `-c`                               | Counts lines (`-l`), words (`-w`), and bytes/characters (`-c`).                                   |
+| `sort`             | `-n`, `-r`, `-u`, `-k`                         | Sorts lines of text (`-n` numeric sort, `-r` reverse, `-u` unique, `-k` sort key/column).         |
+| `uniq`             | `-c`, `-d`, `-u`                               | Filters or counts adjacent duplicate lines (`-c` prefixes occurrence count).                      |
+| `cut`              | `-d`, `-f`, `-c`                               | Extracts specific fields or character ranges from each line (`-d` delimiter, `-f` fields).        |
+| `xargs`            | `-n`, `-P`, `-I`, `-0`                         | Builds and executes commands from standard input (`-P` sets parallel jobs).                       |
+| `tee`              | `-a`, `-i`                                     | Reads standard input and writes to both standard output and files (`-a` appends).                 |
+| `ln`               | `-s`, `-f`, `-v`                               | Creates hard links or symbolic links (`-s` creates a symlink).                                    |
+| `top` / `htop`     | `-u`, `-p`, `-d`                               | Monitors live CPU, memory, and process usage (`-u` filters by user, `-p` by PID).                 |
+| `lsof`             | `-i`, `-p`, `+D`, `-u`                         | Lists open files, network sockets, and processes using them (`-i` network connections).           |
+| `ping`             | `-c`, `-i`, `-W`, `-4` / `-6`                  | Tests reachability and round-trip latency to a host (`-c` sets packet count).                     |
+| `rsync`            | `-avz`, `--delete`, `--dry-run`, `-e`          | Syncs files or directories locally or over SSH (`-a` archive mode, `--dry-run` previews changes). |
+| `man`              | `-k`, `-f`                                     | Opens manual pages (`-k` searches page descriptions by keyword, like `apropos`).                  |
+
+| Command                | Key Flags / Example                                     | Real-World Use Case                                                                                         |
+| :--------------------- | :------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------- |
+| `nmap`                 | `-sC -sV -p- -oA scan 10.10.10.5`                       | Full TCP port sweep (`-p-`), default scripts (`-sC`), service versions (`-sV`), saving all formats (`-oA`). |
+| `ffuf`                 | `-w wordlist.txt -u http://target/FUZZ -mc 200,301,403` | Fast web directory and vhost fuzzing; filters responses by HTTP status codes (`-mc`).                       |
+| `gobuster`             | `dns -d corp.local -w subdomains.txt -t 50`             | Enumerates subdomains or web paths using concurrent worker threads (`-t`).                                  |
+| `sqlmap`               | `-u "http://target/item?id=1" --batch --dbs`            | Tests parameters for SQL injection and enumerates accessible databases non-interactively (`--batch`).       |
+| `hydra`                | `-l admin -P rockyou.txt ssh://10.10.10.12 -t 4`        | Tests authentication endpoints across protocols (SSH, SMB, FTP, HTTP) with controlled parallelism (`-t`).   |
+| `smbclient`            | `-L //10.10.10.8 -N` or `//10.10.10.8/share`            | Lists SMB shares (`-L`), tests null/guest access (`-N`), and transfers files on Windows/Samba hosts.        |
+| `enum4linux-ng`        | `-A 10.10.10.8`                                         | Runs automated SMB/RPC enumeration for users, shares, groups, and password policies.                        |
+| `bloodhound-python`    | `-u user -p pass -d corp.local -ns 10.10.10.2 -c All`   | Collects Active Directory relationship data to map privilege escalation and attack paths.                   |
+| `impacket-GetUserSPNs` | `corp.local/user:pass -dc-ip 10.10.10.2 -request`       | Performs Kerberoasting by requesting service tickets for accounts with an SPN.                              |
+| `msfconsole`           | `use exploit/multi/handler` + `set PAYLOAD ...`         | Manages post-exploitation sessions, listeners, and module workflows in a lab environment.                   |
