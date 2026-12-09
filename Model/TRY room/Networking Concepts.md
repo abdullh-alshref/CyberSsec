@@ -21,7 +21,7 @@ first You should know We have public ip and privite ip  so who can you know if i
 ## UDP || TCP
 UDP (User Datagram Protocol) This is the flash its send packt then packt then packt packt more more more more .............................. using in streming 
 TCP (Transmission Control Protocol)  but this gay its relaxing and chill gay ask **are you her ??**
-                                                             ![[Pasted image 20261207053257.png|706]]                                                                              
+                        ![[Pasted image 20261207053257.png|381]]                                                                              
   this is the three wayhandshake (:
 
 ---

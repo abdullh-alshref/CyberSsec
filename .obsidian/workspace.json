@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Bandit-game/1-10.md",
+                "file": "Model/TRY room/Networking Concepts.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "1-10"
+              "title": "Networking Concepts"
             }
           }
         ]
@@ -198,9 +198,11 @@
   },
   "active": "85ba102469a923c6",
   "lastOpenFiles": [
-    "Model/HTB modle/Linux Fundamentals/File System.md",
     "Model/HTB modle/Windows Fundamentals.md",
+    "images/Pasted image 20261208213929.png",
+    "images/Pasted image 20261208213003.png",
     "Bandit-game/1-10.md",
+    "Model/HTB modle/Linux Fundamentals/File System.md",
     "Model/TRY room/Networking Concepts.md",
     "Model/HTB modle/Network Foundations.md",
     "images/Pasted image 20261207053257.png",
