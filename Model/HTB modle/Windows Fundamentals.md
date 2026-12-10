@@ -69,11 +69,10 @@ Examples:
 ![[Pasted image 20261208213003.png]]
 
 ---
-### Cmdlets
+### Powershell Cmdlets
 https://learn.microsoft.com/en-us/powershell/scripting/developer/cmdlet/cmdlet-overview?view=powershell-7.6&viewFallbackFrom=powershell-7
 ```     powershell
 PS C:\htb>  Get-Help Get-AppPackage
-
 NAME
     Get-AppxPackage
 
@@ -82,16 +81,24 @@ SYNTAX
     Framework | Resource | Bundle | Xap | Optional | All}] [-User <string>] [-Volume <AppxVolume>]
     [<CommonParameters>]
 
-
 ALIASES
     Get-AppPackage
-
 
 REMARKS
     Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
         -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
 ```
+**netstat.exe**
+this command for information one end point or see the TCP UDP connection but ther is power command its ==Get-NetTCPConnection== , if you Enter this command you will see TCP connection 
 
+![[Pasted image 20261209201657.png]]
+to be the make the any command power you should type some flags to see the real answer you want it its easy Serch for flags
+
+
+
+
+
+---
 ## Get-WmiObject
  ***Get-WmiObject*** this command is important for everything its give tou the information about the operating system .
  ```        powershell
@@ -203,6 +210,7 @@ do you know whats mean every char ??
  ---
  ## SMB protocol
  this Protocol for windows (Server Message Block)
+ typing something here
 
 ---
 ## Windows Registry
