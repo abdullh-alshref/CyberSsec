@@ -1,4 +1,5 @@
-  ![[nmap-logo-256x256.png|261]]
+      ![](nmap-logo-256x256%201.png)
+
 
 we have something its name [[Ports]] this ports for give us map over network open and close way to hack the port in every computer like 65535 port when computer open service the open one of the 65535 port like 445 or 22 or  21  ,, Windows NETBOIS can be found on port 139 and SMB 445 but this 65535 its still big and you can't see all of them in real scan so whe have  well-known ports its only ==1024== ports easy to scan and give reports
 
@@ -12,18 +13,21 @@ we have something its name [[Ports]] this ports for give us map over network ope
 - TCP Xmas Scans (`-sX`)
 this is three-way handshake . to be everything Comforable if you not good with this section go to Introductory Networking room
 
-![[{392B76AC-DEB8-4A9E-9922-E97F0B98A25C}.png|462]]
+    ![[{392B76AC-DEB8-4A9E-9922-E97F0B98A25C}.png|462]]
+
+
 
 Three way handshake has three stages . first the connecting terminal This is Request to the target server with the SYN flag set.
-![[{C940F576-F0D2-41E3-9241-13EDDB0CAD2F}.png]]
+    ![[{C940F576-F0D2-41E3-9241-13EDDB0CAD2F}.png]]
 This is one of the fundamental principles of TCP/IP networking, but how does it relate to Nmap?
 - Well, as the name suggests, a TCP Connect scan works by performing the three-way handshake with each target port in turn. In other words, Nmap tries to connect to each specified TCP port, and determines whether the service is open by the response it receives.
 if the port is close its come with RST falg
 
-![[{575D847E-0883-4448-9AB3-AB2E957D77AE}.png|409]]
+    ![[{575D847E-0883-4448-9AB3-AB2E957D77AE}.png|409]]
  but !! What if the port is open, but hidden behind a firewall?
  as With TCP scans, SYN scans (-sS) are used to scan the TCP port-range of a target ,the SYN scan sometimes referred to Half-open scan its mean sends Back a RST TCP packet after reciving a SYN/ACK from the Server (this prevents the server from repeatedly trying to make the request)
-![[cPzF0kU.png|578]]
+ 
+           ![[cPzF0kU.png|417]]
 
 ![[bcgeZmI.png]]
 
