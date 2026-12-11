@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tools/Nmap/Ports.md",
+                "file": "Model/TRY room/Nmap.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Ports"
+              "title": "Nmap"
             }
           }
         ]
@@ -200,20 +200,21 @@
   },
   "active": "cc9a05048fab95e8",
   "lastOpenFiles": [
+    "images/nmap-logo-256x256.png",
+    "images/bcgeZmI.png",
+    "images/cPzF0kU.png",
+    "images/{575D847E-0883-4448-9AB3-AB2E957D77AE}.png",
+    "images/{C940F576-F0D2-41E3-9241-13EDDB0CAD2F}.png",
+    "images/{392B76AC-DEB8-4A9E-9922-E97F0B98A25C}.png",
+    "images/image-2.png",
+    "Tools/Nmap/Scaning.md",
+    "Tools/Nmap/Ports.md",
     "CTF/Machine/HTB target/Tier 0 ww.md",
     "images/Pasted image 20261209213341.png",
     "images/Pasted image 20261209211646.png",
     "images/Pasted image 20261209204427.png",
     "images/Pasted image 20261209204244.png",
-    "images/Pasted image 20261209203622.png",
-    "images/Pasted image 20261209201657.png",
-    "images/Pasted image 20261208213929.png",
-    "images/Pasted image 20261208213003.png",
-    "images/Pasted image 20261207053257.png",
-    "images/Pasted image 20261207052835.png",
     "images",
-    "Tools/Nmap/Scaning.md",
-    "Tools/Nmap/Ports.md",
     "Tools/Nmap",
     "Tools",
     "Model/HTB modle/Linux Fundamentals/File System.md",
