@@ -18,6 +18,7 @@
 first You should know We have public ip and privite ip  so who can you know if its public or not ->
                      ![[Pasted image 20261207052835.png|879]]
 
+---
 ## UDP || TCP
 UDP (User Datagram Protocol) This is the flash its send packt then packt then packt packt more more more more .............................. using in streming 
 TCP (Transmission Control Protocol)  but this gay its relaxing and chill gay ask **are you her ??**

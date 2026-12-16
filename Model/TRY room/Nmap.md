@@ -14,14 +14,11 @@ we have something its name [[Ports]] this ports for give us map over network ope
 this is three-way handshake . to be everything Comforable if you not good with this section go to Introductory Networking room
 
  ![](/images/{392B76AC-DEB8-4A9E-9922-E97F0B98A25C}.png)
-
-
-
 Three way handshake has three stages . first the connecting terminal This is Request to the target server with the SYN flag set.
 ![](/images/{C940F576-F0D2-41E3-9241-13EDDB0CAD2F}.png)
 This is one of the fundamental principles of TCP/IP networking, but how does it relate to Nmap?
 - Well, as the name suggests, a TCP Connect scan works by performing the three-way handshake with each target port in turn. In other words, Nmap tries to connect to each specified TCP port, and determines whether the service is open by the response it receives.
-if the port is close its come with RST falg
+if the port is close its come with RST falg.
 ![472](/images/{575D847E-0883-4448-9AB3-AB2E957D77AE}.png)
  but !! What if the port is open, but hidden behind a firewall?
  as With TCP scans, SYN scans (-sS) are used to scan the TCP port-range of a target ,the SYN scan sometimes referred to Half-open scan its mean sends Back a RST TCP packet after reciving a SYN/ACK from the Server (this prevents the server from repeatedly trying to make the request)
@@ -31,7 +28,59 @@ if the port is close its come with RST falg
 ![](/images/bcgeZmI.png)
 
 It can be used to bypass older Intrusion Detection But not with modern IDS solutions 
-SYN is fast from TCP so its give you advantages Speed and stealth 
+SYN is fast from TCP so its give you advantages Speed and stealth
+### NULL, FIN, Xmas
+The three scann its give you Firewall Evasion
+
+Xmas scans (`-sX`) send a malformed TCP packet and expects a RST response for closed ports.
+![](/images/gKVkGug.png)
+### ICMP Network Scanning
+we want to see which IP addresses contain active hosts, and which do not. One way to do this is by using Nmap to perform a so called "ping sweep" 
+
+```terminal
+joz@kali
+> nmap -sn 192.168.0.0/24
+```
+The `-sn` switch tells Nmap not to scan any ports -- forcing it to rely primarily on ICMP echo packets (or (ARP - Address Resolution Protocol requests on a local network, if run with sudo or directly as the root user) and You should know about class in CIDR.
+
+---
+### NSE 
+(Nmap Scripting Engine) is an incredibly powerful addition to Nmap,
+- `safe`:- Won't affect the target
+- `intrusive`:- Not safe: likely to affect the target  
+- `vuln`:- Scan for vulnerabilities
+- `exploit`:- Attempt to exploit a vulnerability
+- `auth`:- Attempt to bypass authentication for running services (e.g. Log into an FTP server anonymously)
+- `brute`:- Attempt to bruteforce credentials for running services
+- `discovery`:- Attempt to query running services for further information about the network (e.g. query an SNMP server). 
+it use ==_Lua_== programming language
+ ---
+ ## Work with NSE
+  any script in Nmap right her https://nmap.org/nsedoc/
+ - category using `--script=vuln`
+ - `--script=<script-name>`
+ ---
+ ## Searching for Scripts 
+ cheek on this website for git more info on the scripts https://nmap.org/nsedoc/
+ and you can get the scripts to using from your local system like this
+![](/images/aJdVSAP.png)
+
+![](/images/scriptinglocal.png)
+
+___Note the use of asterisks_ (`*`) _on either side of the search term_
+
+---
+
+### Firewall Evasion
+- **Windows Firewall Behavior:** By default, Windows hosts block all **ICMP (ping)** packets, causing Nmap to assume the host is dead and skip scanning it. (If on the same local network, Nmap can use **ARP** requests instead to detect active hosts).
+
+| Flag / Switch           | Function & Purpose                                                                              | Important Notes                                                                                                     |
+| :---------------------- | :---------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------ |
+| `-Pn`                   | Treats target hosts as alive and skips the initial ping discovery check (bypasses ICMP blocks). | Makes scans take much longer; if the host is actually dead, Nmap still checks every specified port.                 |
+| `-f`                    | Fragments packets (splits them into smaller pieces) to evade detection by firewalls or IDS.     | Makes traffic harder for basic filters to inspect.                                                                  |
+| `--mtu <number>`        | Alternative to `-f` that lets you specify the exact Maximum Transmission Unit (packet size).    | The `<number>` **must** be a multiple of `8`.                                                                       |
+| `--scan-delay <time>ms` | Adds a time delay between sent packets.                                                         | Useful on unstable networks and helps bypass time-based firewall/IDS rate limits.                                   |
+| `--badsum`              | Sends packets with an invalid checksum.                                                         | Real TCP/IP stacks drop these packets; if a reply comes back, a firewall or IDS is likely responding automatically. |
 
 
 ---

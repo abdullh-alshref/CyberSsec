@@ -1,5 +1,6 @@
 **ther is file straucture its all linux its file usb mic users desktop bootloder every thing is file system first you must know that everything goes back to the root (/)**
-![[Pasted image 20261204152149.png|697]]
+
+![450](/images/linux_file.jpg)
 
 
 | /                                                   | /home                                         | /root                                         | /bin                                                    | /var                                                             | /tmp                                       |
@@ -147,9 +148,11 @@ and for this tool we have some flags you should know->
 | `-w`        | Matches whole words only (avoids partial word hits).         | `grep -w "root" /etc/passwd`        |
 | `-c`        | Prints only a count of matching lines per file.              | `grep -c "bash" /etc/passwd`        |
 | `-l`        | Prints only the names of files containing matches.           | `grep -rl "10.10.10." /var/log/`    |
-| `-E`        | Enables Extended Regular Expressions (regex patterns).       | `grep -E "error                     |
+| -E          | Enables Extended Regular Expressions (regex patterns).       | `grep -E "error                     |
+ 
+
 # Permission Management
-![[Pasted image 20261204163437.png]]
+
 
 (r) - Read
 (w) - Write

@@ -64,9 +64,6 @@ Examples:
     SCHTASKS /Change /?
     SCHTASKS /ShowSid /?
 ```
----
-
-![[Pasted image 20261208213003.png]]
 
 ---
 ### Powershell Cmdlets
@@ -404,5 +401,7 @@ User Name           SID
 ws01\bob S-1-5-21-674899381-4069889467-2080702030-1002
 ```
 
-![[Pasted image 20261208213929.png]]
+---
+# Skills Assessment
+
 

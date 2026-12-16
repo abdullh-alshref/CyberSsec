@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Model/TRY room/Nmap.md",
+                "file": "Model/HTB modle/Introduction to Windows Command Line.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Nmap"
+              "title": "Introduction to Windows Command Line"
             }
           }
         ]
@@ -93,7 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 319.01249980926514
   },
   "right": {
     "id": "905bdf5fda7308a0",
@@ -200,33 +200,35 @@
   },
   "active": "cc9a05048fab95e8",
   "lastOpenFiles": [
-    "images/nmap-logo-256x256.png",
-    "Model/TRY room/Nmap.md",
-    "images/nmap-logo-256x256 1.png",
-    "images/bcgeZmI.png",
-    "images/cPzF0kU.png",
-    "images/{575D847E-0883-4448-9AB3-AB2E957D77AE}.png",
-    "images/{C940F576-F0D2-41E3-9241-13EDDB0CAD2F}.png",
-    "images/{392B76AC-DEB8-4A9E-9922-E97F0B98A25C}.png",
-    "images/image-2.png",
-    "Tools/Nmap/Scaning.md",
+    "images/{5A30BBD4-CFEF-4694-ACFD-03BBE19D73CE}.png",
+    "Model/HTB modle/Windows Fundamentals.md",
+    "Model/HTB modle/Introduction to Windows Command Line.md",
+    "Model/HTB modle/Linux Fundamentals/File System.md",
     "Tools/Nmap/Ports.md",
+    "Tools/Nmap/Scaning.md",
     "CTF/Machine/HTB target/Tier 0 ww.md",
-    "images/Pasted image 20261209213341.png",
+    "images/mewww.png",
+    "images/scriptinglocal.png",
     "images/Pasted image 20261209211646.png",
+    "images/Pasted image 20261209204427.png",
+    "images/Pasted image 20261209204244.png",
+    "images/Pasted image 20261209201657.png",
+    "images/Pasted image 20261207053257.png",
+    "images/nmap-logo-256x256 1.png",
+    "images/nmap-logo-256x256.png",
+    "images/gKVkGug.png",
+    "Model/TRY room/Networking Concepts.md",
+    "Model/TRY room/Nmap.md",
+    "Bandit-game/1-10.md",
     "images",
     "Tools/Nmap",
     "Tools",
-    "Model/HTB modle/Linux Fundamentals/File System.md",
-    "Model/TRY room/Networking Concepts.md",
-    "Model/HTB modle/Windows Fundamentals.md",
     "Model/HTB modle/Linux Fundamentals",
     "Model/TRY room",
     "Model/HTB modle",
     "Model",
     "CTF/Machine/HTB target",
     "CTF/Machine",
-    "CTF",
-    "Bandit-game/1-10.md"
+    "CTF"
   ]
 }
